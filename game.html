@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Juego de Plataformas</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+    <h1>Mi Juego de Plataformas</h1>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <div id="touch-controls">
+        <button id="left-btn" class="touch-btn">←</button>
+        <button id="right-btn" class="touch-btn">→</button>
+        <button id="jump-btn" class="touch-btn">↑</button>
+    </div>
+    
+    <img id="screamerImage" src="screamer.jpg" alt="Screamer" class="end-game-image">
+    <img id="victoryImage" src="victoria.jpg" alt="Victoria" class="end-game-image">
+    
+    <button id="restartButton">Reiniciar Juego</button>
+
+    <script src="game.js"></script>
+</body>
+</html>

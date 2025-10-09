@@ -1,0 +1,82 @@
+/* Estilos generales del cuerpo de la página */
+body {
+    background-color: #333;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Estilos para el lienzo del juego */
+canvas {
+    background-color: #87CEEB; /* Un color de cielo azul */
+    border: 5px solid #000;
+}
+
+/* Clase para las imágenes de fin de juego */
+.end-game-image {
+    display: none; /* Ocultas por defecto */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que la imagen cubra toda la pantalla */
+    z-index: 10; /* Se asegura de que esté por encima del canvas */
+}
+/* Estilos para el botón de reinicio */
+#restartButton {
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: none; /* Oculto por defecto, igual que las imágenes */
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid black;
+    z-index: 11; /* Asegura que esté por encima de las imágenes */
+}
+/* Estilos para el lienzo del juego */
+canvas {
+    background-color: #87CEEB; /* Un color de cielo azul */
+    border: 5px solid #000;
+}
+
+/* Clase para las imágenes de fin de juego */
+.end-game-image {
+    display: none; /* Ocultas por defecto */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que la imagen cubra toda la pantalla */
+    z-index: 10; /* Se asegura de que esté por encima del canvas */
+}
+
+/* Estilos para el botón de reinicio */
+#restartButton {
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid black;
+    
+    /* Propiedades para posicionarlo y ocultarlo */
+    display: none; /* Oculto por defecto */
+    position: absolute;
+    top: 75%; /* Lo ponemos un poco más abajo para que no tape la imagen */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 11; /* Asegura que esté por encima de las imágenes */
+}
